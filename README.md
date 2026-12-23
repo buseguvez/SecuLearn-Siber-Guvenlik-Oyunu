@@ -27,7 +27,20 @@ Bu proje sadece siber güvenliği öğretmekle kalmaz, aynı zamanda arka planda
 * Thread (İş Parçacığı) Yönetimi: Veritabanı sorguları sırasında oyunun donmasını engellemek için `Async/Task` yapısı kullanılarak asenkron veri çekme işlemi yapılmıştır.
 * Optimizasyon: Oyun içi zaman kontrolü (`Time.timeScale`) ve etkili bellek yönetimi uygulanmıştır.
 
-📸 Ekran Görüntüleri
+## 🚀 Kurulum ve Çalıştırma
+
+Proje **Unity 6 (6000.3.0f1)** ile geliştirilmiştir. Oyunu kendi ortamınızda çalıştırmak için:
+
+1. Unity Hub üzerinden `SiberGuvenlikOyunu` klasörünü Unity 6000.3.0f1 ile açın.
+2. Firebase Console'da yeni bir proje oluşturup Android uygulaması ekleyin (paket adı: `com.BuseGuvez.SecuLearn`).
+3. İndirdiğiniz `google-services.json` dosyasını `SiberGuvenlikOyunu/Assets/` altına kopyalayın (güvenlik nedeniyle depoda tutulmaz).
+4. Firebase Authentication bölümünde **E-posta/Şifre** sağlayıcısını etkinleştirin.
+5. Unity'de `Assets > External Dependency Manager > Android Resolver > Force Resolve` adımını çalıştırın.
+6. `File > Build Profiles` üzerinden Android (veya WebGL) platformunu seçip cihaza/emülatöre derleyin.
+
+> `Assets/GeneratedLocalRepo/` klasörü External Dependency Manager tarafından otomatik üretilir ve depoda tutulmaz (`Assets > External Dependency Manager > Android Resolver > Force Resolve` ile yeniden oluşturulur).
+
+## 📸 Ekran Görüntüleri
 <table align="center">
   <tr>
     <td><img src="screenshots/01.jpeg" width="220"></td>
@@ -47,12 +60,13 @@ Bu proje sadece siber güvenliği öğretmekle kalmaz, aynı zamanda arka planda
     <td><img src="screenshots/11.jpeg" width="220"></td>
     <td><img src="screenshots/12.jpeg" width="220"></td>
   </tr>
- <tr>
-   <td><img src="screenshots/13.jpeg" width="350"></td>
-    <td><img src="screenshots/14.jpeg" width="350"></td>
-    <td><img src="screenshots/15.jpeg" width="350"></td>
-     <td><img src="screenshots/16.jpeg" width="350"></td>
-    
+  <tr>
+    <td><img src="screenshots/13.jpeg" width="220"></td>
+    <td><img src="screenshots/14.jpeg" width="220"></td>
+    <td><img src="screenshots/15.jpeg" width="220"></td>
+    <td><img src="screenshots/16.jpeg" width="220"></td>
   </tr>
- 
+  <tr>
+    <td><img src="screenshots/17.jpeg" width="220"></td>
+  </tr>
 </table>
